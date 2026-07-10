@@ -13,6 +13,21 @@ This repository will contain the development of a modern frontend application us
 - Tailwind CSS
 - Cursor
 
-## Development
+## Getting Started
 
-Project setup instructions will be added as development progresses.
+### Prerequisites
+
+- [Node.js](https://nodejs.org/) (LTS)
+- npm
+- Git
+
+### Installation
+
+```bash
+git clone https://github.com/dzakiakmalr/frontend-caps-project.git
+cd frontend-caps-project
+npm install
+npm run dev
+```
+
+Open [http://localhost:3000](http://localhost:3000) to view the application.
