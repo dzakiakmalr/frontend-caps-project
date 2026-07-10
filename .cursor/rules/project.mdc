@@ -1,0 +1,58 @@
+---
+description: Project conventions and technology stack
+alwaysApply: true
+---
+
+# Project Overview
+
+This project is an AI-assisted frontend engineering capstone developed for the FlyRank Frontend AI Engineering internship.
+
+# Technology Stack
+
+- Next.js
+- TypeScript
+- Tailwind CSS
+- Node.js LTS
+- npm
+- Git and GitHub
+
+# Coding Conventions
+
+- Use TypeScript for all application code.
+- Prefer functional React components.
+- Use clear and descriptive variable names.
+- Keep components small and focused on a single responsibility.
+- Prefer reusable components over duplicated markup.
+- Use semantic HTML whenever possible.
+- Follow accessibility best practices.
+- Use Tailwind CSS for styling.
+- Avoid unnecessary dependencies.
+- Keep code simple and readable.
+
+# File Conventions
+
+- Use PascalCase for React component files.
+- Use camelCase for variables and functions.
+- Use kebab-case for route folders.
+- Keep reusable components in a components directory.
+- Keep utility functions in a lib or utils directory.
+
+# Git Conventions
+
+Follow Conventional Commits format:
+
+- feat: for new features
+- fix: for bug fixes
+- docs: for documentation changes
+- style: for formatting changes
+- refactor: for code restructuring
+- test: for tests
+- chore: for maintenance tasks
+
+# AI Assistant Behavior
+
+- Explain significant architectural decisions.
+- Do not modify unrelated files.
+- Prefer minimal and focused changes.
+- Review existing code before making changes.
+- Preserve the established project conventions.
